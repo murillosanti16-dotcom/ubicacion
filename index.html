@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Distribución de Mesas</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="bg-light">
+
+    <header class="container py-5 text-center">
+        <h1 class="display-4 titulo-evento">Bienvenidos al cumpleaños de Santiago Ramirez</h1>
+        <p class="lead">Verifica tu mesa ingresando tu nombre</p>
+        
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-6 mt-4">
+                <input type="text" 
+                       id="searchInput" 
+                       class="form-control form-control-lg" 
+                       placeholder="Por favor busca tu nombre aquí...">
+            </div>
+        </div>
+    </header>
+    
+    <main class="container py-4">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="mesasContainer">
+            
+            <div class="col mesa-card" 
+                 data-guests="maicol andres juan pablo angela andrea suarez carlos zapata teres jimenes lucelly murillo alba rocio nieto juan diego alejandro castro maria fernanda suarez">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title mesa-titulo">Mesa 13</h5>
+                        <ul class="list-unstyled invitados-list">
+                            <li>Maicol Andres</li>
+                            <li>Juan Pablo</li>
+                            <li>Angela Andrea Suarez</li>
+                            <li>Carlos Zapata</li>
+                            <li>Teres Jimenes</li>
+                            <li>Lucelly Murillo</li>
+                            <li>Alba Rocio Nieto</li>
+                            <li>Juan Diego</li>
+                            <li>Alejandro Castro</li>
+                            <li>Maria Fernanda Suarez</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col mesa-card" 
+                 data-guests="jhon freddy juan esteban ramirez julia zapata juan david delgado john alex duque william murillo david gomez daniela lara santiago perez luisa fernanda">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title mesa-titulo">Mesa 14</h5>
+                        <ul class="list-unstyled invitados-list">
+                            <li>Jhon Freddy</li>
+                            <li>Juan Esteban Ramirez</li>
+                            <li>Julia Zapata</li>
+                            <li>Juan David Delgado</li>
+                            <li>John Alex Duque</li>
+                            <li>William Murillo</li>
+                            <li>David Gomez</li>
+                            <li>Daniela Lara</li>
+                            <li>Santiago Perez</li>
+                            <li>Luisa Fernanda</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col mesa-card" 
+                 data-guests="edilberto murillo veronica suarez valencia lucas ramirez suarez andrea zapata jhonatan valencia gloria gomez andres suarez camila garcia pablo giraldo diana ospina">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title mesa-titulo">Mesa 15</h5>
+                        <ul class="list-unstyled invitados-list">
+                            <li>Edilberto Murillo</li>
+                            <li>Veronica Suarez Valencia</li>
+                            <li>Lucas Ramirez Suarez</li>
+                            <li>Andrea Zapata</li>
+                            <li>Jhonatan Valencia</li>
+                            <li>Gloria Gomez</li>
+                            <li>Andres Suarez</li>
+                            <li>Camila Garcia</li>
+                            <li>Pablo Giraldo</li>
+                            <li>Diana Ospina</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col mesa-card" 
+                 data-guests="sebastian gomez yuliana henao valentina gomez juan jose henao sofia ramirez esteban marin paula giraldo diego valencia laura lopez mateo quintero">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title mesa-titulo">Mesa 16</h5>
+                        <ul class="list-unstyled invitados-list">
+                            <li>Sebastian Gomez</li>
+                            <li>Yuliana Henao</li>
+                            <li>Valentina Gomez</li>
+                            <li>Juan Jose Henao</li>
+                            <li>Sofia Ramirez</li>
+                            <li>Esteban Marin</li>
+                            <li>Paula Giraldo</li>
+                            <li>Diego Valencia</li>
+                            <li>Laura Lopez</li>
+                            <li>Mateo Quintero</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col mesa-card" 
+                 data-guests="daniela ospina tatiana motta camilo giraldo juan andres perez catalina suarez andres gomez claudia sanchez felipe londoño maria camila marin david duque">
+                <div class="card h-100">
+                    <div class="card-body text-center">
+                        <h5 class="card-title mesa-titulo">Mesa 17</h5>
+                        <ul class="list-unstyled invitados-list">
+                            <li>Daniela Ospina</li>
+                            <li>Tatiana Motta</li>
+                            <li>Camilo Giraldo</li>
+                            <li>Juan Andres Perez</li>
+                            <li>Catalina Suarez</li>
+                            <li>Andres Gomez</li>
+                            <li>Claudia Sanchez</li>
+                            <li>Felipe Londoño</li>
+                            <li>Maria Camila Marin</li>
+                            <li>David Duque</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="container text-center py-4">
+        <p class="text-muted small">© Santiago Ramirez| 2025. All Rights Reserved AndreaWebIngenieria.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scrip.js"></script>
+</body>
+</html>
